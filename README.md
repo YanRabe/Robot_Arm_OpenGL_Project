@@ -1,4 +1,4 @@
-# TP Robot -- ENSEEIHT 2SN Computer Graphics course (OpenGL)
+# TP Robot &emdash; ENSEEIHT 2SN Computer Graphics course (OpenGL)
 
 A small computer graphics project using OpenGL and C++ to render a primitve robot arm. This project uses OpenGL and depends on FreeGLUT (included in the project).
 
